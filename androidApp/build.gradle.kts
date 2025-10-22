@@ -1,12 +1,13 @@
 plugins {
     alias(libs.plugins.androidApplication)
     alias(libs.plugins.kotlinAndroid)
+    alias(libs.plugins.jetbrainsCompose)
     alias(libs.plugins.compose.compiler)
 }
 
 android {
     namespace = "com.example.mykmp.android"
-    compileSdk = 35
+    compileSdk = 36
     defaultConfig {
         applicationId = "com.example.mykmp.android"
         minSdk = 26
@@ -28,19 +29,23 @@ android {
         }
     }
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_1_8
-        targetCompatibility = JavaVersion.VERSION_1_8
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
     }
-    kotlinOptions {
+    kotlin {
+        jvmToolchain(17)
+    }
+    /*kotlinOptions {
         jvmTarget = "1.8"
-    }
+    }*/
 }
 
 dependencies {
     implementation(projects.shared)
     implementation(libs.compose.ui)
-    implementation(libs.compose.ui.tooling.preview)
-    implementation(libs.compose.material3)
+    //implementation(libs.activity.ktx)
+
     implementation(libs.androidx.activity.compose)
-    debugImplementation(libs.compose.ui.tooling)
+
+    //implementation("com.kmpnetwork:shared:0.0.1")
 }

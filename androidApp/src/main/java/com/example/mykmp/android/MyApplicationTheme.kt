@@ -1,6 +1,6 @@
 package com.example.mykmp.android
 
-import androidx.compose.foundation.isSystemInDarkTheme
+/*import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Shapes
@@ -52,4 +52,4 @@ fun MyApplicationTheme(
         shapes = shapes,
         content = content
     )
-}
+}*/
